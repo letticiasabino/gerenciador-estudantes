@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "nome": "Ana Souza",
+    "idade": 20,
+    "email": "ana.souza@gmail.com",
+    "notas": [
+      8,
+      5,
+      9
+    ],
+    "media": 7.33
+  },
+  {
+    "id": 2,
+    "nome": "Bruno Oliveira",
+    "idade": 22,
+    "email": "bruno.oliveira@gmail.com",
+    "notas": [
+      6,
+      7,
+      8
+    ],
+    "media": 7
+  },
+  {
+    "id": 3,
+    "nome": "Carla Santos",
+    "idade": 19,
+    "email": "carla.santos@gmail.com",
+    "notas": [
+      9,
+      9,
+      10
+    ],
+    "media": 9.33
+  },
+  {
+    "id": 4,
+    "nome": "Diego Lima",
+    "idade": 21,
+    "email": "diego.lima@gmail.com",
+    "notas": [
+      7,
+      8,
+      6
+    ],
+    "media": 7
+  },
+  {
+    "id": 5,
+    "nome": "Fernanda Costa",
+    "idade": 23,
+    "email": "fernanda.costa@gmail.com",
+    "notas": [
+      10,
+      9,
+      8
+    ],
+    "media": 9
+  },
+  {
+    "id": 6,
+    "nome": "Gabriel Rocha",
+    "idade": 20,
+    "email": "gabriel.rocha@gmail.com",
+    "notas": [
+      7,
+      8,
+      7
+    ],
+    "media": 7.33
+  },
+  {
+    "id": 7,
+    "nome": "Helena Martins",
+    "idade": 22,
+    "email": "helena.martins@gmail.com",
+    "notas": [
+      8,
+      9,
+      9
+    ],
+    "media": 8.67
+  },
+  {
+    "id": 8,
+    "nome": "Igor Alves",
+    "idade": 21,
+    "email": "igor.alves@gmail.com",
+    "notas": [
+      6,
+      6,
+      7
+    ],
+    "media": 6.33
+  },
+  {
+    "id": 9,
+    "nome": "Juliana Ribeiro",
+    "idade": 19,
+    "email": "juliana.ribeiro@gmail.com",
+    "notas": [
+      9,
+      8,
+      7
+    ],
+    "media": 8
+  },
+  {
+    "id": 10,
+    "nome": "Kaua Ferreira",
+    "idade": 24,
+    "email": "kaue.ferreira@gmail.com",
+    "notas": [
+      8,
+      7,
+      7
+    ],
+    "media": 7.33
+  },
+  {
+    "id": 11,
+    "nome": "Larissa Pinto",
+    "idade": 20,
+    "email": "larissa.pinto@gmail.com",
+    "notas": [
+      7,
+      8,
+      9
+    ],
+    "media": 8
+  },
+  {
+    "id": 12,
+    "nome": "Matheus Gomes",
+    "idade": 21,
+    "email": "matheus.gomes@gmail.com",
+    "notas": [
+      6,
+      7,
+      8
+    ],
+    "media": 7
+  },
+  {
+    "id": 13,
+    "nome": "Natália Costa",
+    "idade": 22,
+    "email": "natalia.costa@gmail.com",
+    "notas": [
+      9,
+      10,
+      8
+    ],
+    "media": 9
+  },
+  {
+    "id": 14,
+    "nome": "Otávio Nunes",
+    "idade": 23,
+    "email": "otavio.nunes@gmail.com",
+    "notas": [
+      7,
+      7,
+      6
+    ],
+    "media": 6.67
+  },
+  {
+    "id": 15,
+    "nome": "Patrícia Lima",
+    "idade": 19,
+    "email": "patricia.lima@gmail.com",
+    "notas": [
+      8,
+      8,
+      7
+    ],
+    "media": 7.67
+  },
+  {
+    "id": 16,
+    "nome": "Queila Souza",
+    "idade": 20,
+    "email": "queila.souza@gmail.com",
+    "notas": [
+      6,
+      7,
+      9
+    ],
+    "media": 7.33
+  },
+  {
+    "id": 17,
+    "nome": "Rafael Dias",
+    "idade": 21,
+    "email": "rafael.dias@gmail.com",
+    "notas": [
+      8,
+      8,
+      8
+    ],
+    "media": 8
+  },
+  {
+    "id": 18,
+    "nome": "Sofia Melo",
+    "idade": 22,
+    "email": "sofia.melo@gmail.com",
+    "notas": [
+      9,
+      9,
+      9
+    ],
+    "media": 9
+  },
+  {
+    "id": 19,
+    "nome": "Tiago Carvalho",
+    "idade": 23,
+    "email": "tiago.carvalho@gmail.com",
+    "notas": [
+      7,
+      8,
+      6
+    ],
+    "media": 7
+  },
+  {
+    "id": 20,
+    "nome": "Úrsula Fernandes",
+    "idade": 20,
+    "email": "ursula.fernandes@gmail.com",
+    "notas": [
+      8,
+      9,
+      7
+    ],
+    "media": 8
+  },
+  {
+    "id": 21,
+    "nome": "Vitor Almeida",
+    "idade": 21,
+    "email": "vitor.almeida@gmail.com",
+    "notas": [
+      6,
+      7,
+      7
+    ],
+    "media": 6.67
+  },
+  {
+    "id": 22,
+    "nome": "Wesley Araújo",
+    "idade": 22,
+    "email": "wesley.araujo@gmail.com",
+    "notas": [
+      8,
+      6,
+      7
+    ],
+    "media": 7
+  },
+  {
+    "id": 23,
+    "nome": "Xênia Barros",
+    "idade": 23,
+    "email": "xenia.barros@gmail.com",
+    "notas": [
+      9,
+      8,
+      10
+    ],
+    "media": 9
+  },
+  {
+    "id": 25,
+    "nome": "Zara Teixeira",
+    "idade": 20,
+    "email": "zara.teixeira@gmail.com",
+    "notas": [
+      8,
+      9,
+      9
+    ],
+    "media": 8.67
+  },
+  {
+    "id": 27,
+    "nome": "Luna Maria",
+    "idade": 30,
+    "email": "lunamaria@gmail.com",
+    "notas": [
+      8,
+      7,
+      6
+    ],
+    "media": "7.00"
+  },
+  {
+    "id": 28,
+    "nome": "Lorrayne Silva",
+    "idade": 26,
+    "email": "lorrayne130.silva@gmail.com",
+    "notas": [
+      10,
+      9.5,
+      10
+    ],
+    "media": "9.83"
+  },
+  {
+    "id": 29,
+    "nome": "Valentina Emanuele",
+    "idade": 21,
+    "email": "valentina.manu@gmail.com",
+    "notas": [
+      8,
+      9,
+      10
+    ],
+    "media": "9.00"
+  },
+  {
+    "id": 30,
+    "nome": "Nubia Nunes",
+    "idade": 24,
+    "email": "nununes@gmail.com",
+    "notas": [
+      2,
+      4,
+      5
+    ],
+    "media": "3.67"
+  },
+  {
+    "id": 31,
+    "nome": "Jorge Renato",
+    "idade": 22,
+    "email": "jrenato@yahoo.com.br",
+    "notas": [
+      4,
+      7,
+      1
+    ],
+    "media": "4.00"
+  },
+  {
+    "id": 32,
+    "nome": "Elinete Mesquita",
+    "idade": 57,
+    "email": "elineth.mesquita@gmail.com",
+    "notas": [
+      2,
+      3,
+      8
+    ],
+    "media": "4.33"
+  }
+]
