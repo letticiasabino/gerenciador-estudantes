@@ -5,12 +5,16 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "dev": "node --watch src/index.js",
+    "web": "node src/server.js",
+    "dev:web": "node --watch src/server.js"
   },
   "keywords": [],
   "author": "Lettícia Sabino",
   "license": "ISC",
   "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
     "readline-sync": "^1.4.10"
   }
 }

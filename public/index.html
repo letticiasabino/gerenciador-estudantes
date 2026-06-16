@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Estudantes</title>
+  <meta name="description" content="Painel administrativo para gestão de estudantes">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  
+  <!-- Tela de Login -->
+  <div id="login-screen" class="screen active">
+    <div class="animated-bg"></div>
+    <div class="login-box glass-panel">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path></svg>
+      </div>
+      <h1>Bem-vindo</h1>
+      <p>Gerenciador de Estudantes</p>
+      
+      <form id="login-form">
+        <div class="input-group">
+          <label for="login">Usuário</label>
+          <input type="text" id="login" required autocomplete="username" placeholder="Digite seu usuário">
+        </div>
+        <div class="input-group">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" required autocomplete="current-password" placeholder="Digite sua senha">
+        </div>
+        <div class="error-message" id="login-error"></div>
+        <button type="submit" class="btn primary-btn">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard-screen" class="screen">
+    <nav class="sidebar glass-panel">
+      <div class="logo-small">GE</div>
+      <ul class="nav-links">
+        <li class="active" data-view="estudantes">Lista de Estudantes</li>
+        <li data-view="relatorios">Relatórios</li>
+        <li data-view="dashboards">Dashboards</li>
+      </ul>
+      <button id="logout-btn" class="btn icon-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        Sair
+      </button>
+    </nav>
+
+    <main class="content-area">
+      <!-- View: Lista de Estudantes -->
+      <div id="view-estudantes" class="view active">
+        <header class="top-bar">
+          <h2>Lista de Estudantes</h2>
+          <div class="actions">
+            <div class="search-box glass-input">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="text" id="search-input" placeholder="Buscar por nome...">
+            </div>
+            <button id="btn-add-student" class="btn primary-btn">+ Novo</button>
+          </div>
+        </header>
+        
+        <div class="card glass-panel">
+          <div class="table-container">
+            <table id="students-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Nome</th>
+                  <th>Idade</th>
+                  <th>Email</th>
+                  <th>Média</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+              <tbody id="students-tbody">
+                <!-- Preenchido via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- View: Relatórios -->
+      <div id="view-relatorios" class="view">
+        <header class="top-bar">
+          <h2>Relatórios</h2>
+        </header>
+        <div class="reports-grid">
+          <div class="card glass-panel highlight-card">
+            <h3>Média Geral</h3>
+            <div class="big-number" id="media-turma-val">0.00</div>
+          </div>
+          <div class="card glass-panel highlight-card">
+            <h3>Melhor Aluno</h3>
+            <div class="big-number" id="melhor-aluno-val">-</div>
+            <div class="subtitle" id="melhor-aluno-media"></div>
+          </div>
+        </div>
+
+        <div class="card glass-panel mt-4">
+          <h3>Situação dos Alunos</h3>
+          <div class="situacao-container">
+            <div class="situacao-column aprovados">
+              <h4>Aprovados</h4>
+              <ul id="list-aprovados"></ul>
+            </div>
+            <div class="situacao-column recuperacao">
+              <h4>Recuperação</h4>
+              <ul id="list-recuperacao"></ul>
+            </div>
+            <div class="situacao-column reprovados">
+              <h4>Reprovados</h4>
+              <ul id="list-reprovados"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- View: Dashboards -->
+      <div id="view-dashboards" class="view">
+        <header class="top-bar">
+          <h2>Dashboards</h2>
+        </header>
+        <div class="dashboards-grid">
+          <div class="card glass-panel dashboard-card">
+            <h3>Situação dos Alunos</h3>
+            <div class="chart-container">
+              <canvas id="chart-situacao"></canvas>
+            </div>
+          </div>
+          <div class="card glass-panel dashboard-card">
+            <h3>Distribuição de Idades</h3>
+            <div class="chart-container">
+              <canvas id="chart-idade"></canvas>
+            </div>
+          </div>
+          <div class="card glass-panel dashboard-card full-width">
+            <h3>Média de Todos os Estudantes</h3>
+            <div class="chart-container-large">
+              <canvas id="chart-medias"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal Adicionar/Editar -->
+  <div id="modal-estudante" class="modal-overlay">
+    <div class="modal glass-panel">
+      <div class="modal-header">
+        <h3 id="modal-title">Novo Estudante</h3>
+        <button class="close-modal-btn">&times;</button>
+      </div>
+      <form id="form-estudante">
+        <input type="hidden" id="estudante-id">
+        <div class="input-group">
+          <label for="est-nome">Nome</label>
+          <input type="text" id="est-nome" required>
+        </div>
+        <div class="input-group">
+          <label for="est-idade">Idade</label>
+          <input type="number" id="est-idade" required min="1">
+        </div>
+        <div class="input-group">
+          <label for="est-email">Email</label>
+          <input type="email" id="est-email">
+        </div>
+        <div class="input-group" id="group-notas">
+          <label for="est-notas">Notas (separadas por vírgula)</label>
+          <input type="text" id="est-notas" placeholder="Ex: 8.5, 7, 9">
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn secondary-btn close-modal-btn">Cancelar</button>
+          <button type="submit" class="btn primary-btn">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -358,5 +358,17 @@
       8
     ],
     "media": "4.33"
+  },
+  {
+    "id": 33,
+    "nome": "Lettícia Sabino",
+    "idade": 27,
+    "email": "letticia@email.com",
+    "notas": [
+      10,
+      10,
+      10
+    ],
+    "media": "10.00"
   }
 ]
